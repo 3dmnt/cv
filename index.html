@@ -3,660 +3,241 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Francisco J. Dorado · CV (estilo Supabase)</title>
-<meta name="claude:search" content="Currículum interactivo de un desarrollador frontend y full stack, diseñador UX/UI e infoarquitecto 3D, presentado como un pitch deck por secciones. Se navega con puntos laterales o con el teclado, se filtran los renders 3D por categoría se recorren capturas completas de webs en marcos de navegador y un carrusel de mockups, además de una cuadrícula de publicaciones de Instagram y un reel en marco de móvil. Fondo claro y oscuro alterno casi monocromo en blanco y negro con un único verde esmeralda como acento, todo en una sans humanista.">
+<title>Francisco J. Dorado · Diseñador UX/UI y desarrollador front-end / full stack</title>
+<meta name="description" content="Portfolio de Francisco J. Dorado: diseño UX/UI y desarrollo front-end y full stack desde Sevilla. OICHES, Traza Estudio Láser y SoundLife.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;
---dk:#141413;--lt:#faf9f5;--g1:#b0aea5;--g2:#e8e6dc;--or:#d97757;--bl:#6a9bcc;--gr:#788c5d;
---bg:light-dark(#faf9f5,#1d1d1b);--ink:light-dark(#141413,#faf9f5);--soft:light-dark(#e8e6dc,#2a2a27);--line:light-dark(#d6d3c7,#3a3935);--mute:light-dark(#55544f,#b0aea5)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-snap-type:y proximity}
-body.lock{overflow:hidden}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Lora',Georgia,serif;overflow-x:clip}
-h1,h2,h3,.ps,nav,button,.chip,.k{font-family:'Poppins',Arial,sans-serif}
-h1,h2,h3{font-weight:700;line-height:1.08;margin:0 0 .5em;text-wrap:balance}
-h2{font-size:clamp(30px,4.6vw,48px)}
-h3{font-size:20px;line-height:1.25}
-p{margin:0 0 1em;max-width:66ch;text-wrap:pretty}
-a{color:inherit}
-img{display:block;max-width:100%}
-section{min-height:100svh;scroll-snap-align:start;padding:clamp(72px,9vh,110px) 20px 64px;display:flex;align-items:center}
-.w{width:100%;max-width:1240px;margin:0 auto}
-.dark{background:var(--dk);color:var(--lt);--ink:#faf9f5;--soft:#22221f;--line:#3a3935;--mute:#b0aea5}
-.dark p,.dark li{color:#faf9f5}
-.sub{color:var(--mute);font-size:15px}
-
-/* barra superior */
-header{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:color-mix(in srgb,var(--dk) 88%,transparent);color:var(--lt);backdrop-filter:blur(8px)}
-header b{font:700 15px 'Poppins',Arial,sans-serif;white-space:nowrap}
-header nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
-header nav a{flex:none;font-size:13px;text-decoration:none;padding:8px 10px;border-radius:99px;white-space:nowrap;color:#e8e6dc}
-header nav a.on{background:var(--or);color:var(--dk)}
-#cnt{font:500 13px 'Poppins',Arial,sans-serif;color:var(--g1);white-space:nowrap}
-
-/* puntos laterales */
-#dots{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:10px}
-#dots button{width:12px;height:12px;border-radius:50%;border:2px solid var(--g1);background:transparent;padding:0;cursor:pointer}
-#dots button.on{background:var(--or);border-color:var(--or)}
-@media(max-width:700px){#dots{display:none}header b{display:none}}
-
-/* portada */
-.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
-.hero h1{font-size:clamp(40px,6.4vw,76px);line-height:1}
-.role{font:500 clamp(16px,2vw,20px)/1.4 'Poppins',Arial,sans-serif;color:var(--g2);margin-bottom:22px}
-.stage{position:relative;background:var(--lt);border-radius:28px;aspect-ratio:1;display:grid;place-items:center;overflow:hidden}
-.stage img{width:86%;mix-blend-mode:multiply;transition:transform .6s,opacity .6s}
-.stage .sw{position:absolute;left:16px;bottom:14px;display:flex;gap:8px}
-.stage .sw button{width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;background:var(--g2);color:var(--dk);font-size:13px;font-weight:700}
-.stage .sw button.on{background:var(--or)}
-.stage figcaption{position:absolute;right:18px;bottom:22px;font:500 13px 'Poppins',Arial,sans-serif;color:#55544f}
-.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
-.fig{border-top:3px solid var(--c);padding-top:10px}
-.fig .k{font-size:clamp(28px,3.6vw,40px);font-weight:700;line-height:1}
-.fig span{font-size:14px;color:var(--g1)}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:99px;border:2px solid var(--or);background:var(--or);color:var(--dk);font:600 15px 'Poppins',Arial,sans-serif;text-decoration:none;cursor:pointer}
-.btn.o{background:transparent;color:inherit;border-color:var(--g1)}
-@media(max-width:560px){.stage figcaption{display:none}}
-@media(max-width:820px){.hero{grid-template-columns:1fr}.stage{max-width:460px;width:100%;justify-self:center}}
-
-/* perfil */
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px);align-items:start}
-@media(max-width:820px){.two{grid-template-columns:1fr}}
-.lead{font-size:clamp(19px,2.2vw,23px);line-height:1.5}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.sk{background:var(--soft);border-radius:18px;padding:18px;border-top:4px solid var(--c)}
-.sk h3{font-size:16px;margin-bottom:10px}
-.tags{display:flex;flex-wrap:wrap;gap:6px}
-.tags span{font:500 13px 'Poppins',Arial,sans-serif;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
-
-/* trayectoria */
-.tl{display:grid;gap:10px;margin-top:28px}
-.yr{display:grid;grid-template-columns:repeat(6,1fr);font:500 12px 'Poppins',Arial,sans-serif;color:var(--mute);margin-left:clamp(0px,30%,340px)}
-.row{width:100%;display:grid;grid-template-columns:minmax(0,30%) minmax(0,1fr);gap:16px;align-items:center;cursor:pointer;border-radius:14px;padding:8px;border:0;background:none;color:inherit;text-align:left;font:inherit}
-.row:hover,.row:focus-visible,.row.on{background:var(--soft)}
-.row>span{display:block}.row b{font:700 15px/1.3 'Poppins',Arial,sans-serif;display:block}
-.row small{font-size:13px;color:var(--mute)}
-.track{display:block;position:relative;height:18px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/6))}
-.bar{position:absolute;top:2px;bottom:2px;border-radius:99px;background:var(--c)}
-.det{margin-top:18px;background:var(--soft);border-left:4px solid var(--or);border-radius:0 16px 16px 0;padding:18px 22px;min-height:120px}
-.det ul{margin:6px 0 0;padding-left:20px}
-@media(max-width:640px){.row{grid-template-columns:1fr}.yr{margin-left:8px}}
-
-/* portfolio 3D */
-.bar2{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 22px}
-.chip{min-height:44px;padding:8px 18px;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:inherit;font-size:14px;font-weight:500;cursor:pointer}
-.chip.on{background:var(--dk);color:var(--lt);border-color:var(--dk)}
-.dark .chip.on{background:var(--lt);color:var(--dk)}
-.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
-.card{grid-column:span var(--s,2);background:#faf9f5;border-radius:20px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;padding:0;text-align:left;color:#141413;font:inherit;display:flex;flex-direction:column;transition:transform .25s}
-.card:hover{transform:translateY(-4px)}
-.card .im{flex:1;display:grid;place-items:center;padding:12px;min-height:200px}
-.card img{max-height:340px;object-fit:contain;mix-blend-mode:multiply}
-.card .cap{padding:12px 16px 16px;border-top:4px solid var(--c);background:#faf9f5}
-.card .cap b{font:700 15px 'Poppins',Arial,sans-serif;display:block}
-.card .cap span{font-size:14px;color:#55544f}
-.card[hidden]{display:none}
-@media(max-width:900px){.card{grid-column:span 3}.card.wide{grid-column:span 6}}
-@media(max-width:560px){.card[data-i="2"],.card.mw{grid-column:span 6}.grid{gap:10px}.card .im{min-height:0;padding:8px}.card .cap{padding:10px 12px 12px}.card .cap b{font-size:14px}.card .cap span{font-size:13px}}
-
-/* webs */
-.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
-@media(max-width:820px){.sites{grid-template-columns:1fr}}
-.site h3{margin:16px 0 4px}
-.site .tags span{background:transparent;border-color:#3a3935;color:#e8e6dc}
-.brw{border-radius:16px;overflow:hidden;background:#22221f;border:1px solid #3a3935}
-.brw .top{display:flex;align-items:center;gap:6px;padding:10px 12px}
-.brw .top i{width:10px;height:10px;border-radius:50%;background:#3a3935}
-.brw .top i:nth-child(1){background:var(--or)}.brw .top i:nth-child(2){background:var(--bl)}.brw .top i:nth-child(3){background:var(--gr)}
-.brw .url{flex:1;margin-left:8px;font:500 12px 'Poppins',Arial,sans-serif;color:#b0aea5;background:#141413;border-radius:99px;padding:5px 12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.tabs{display:flex;gap:4px;padding:0 10px 10px}
-.tabs button{min-height:36px;font:500 13px 'Poppins',Arial,sans-serif;padding:6px 12px;border-radius:10px;border:0;background:transparent;color:#b0aea5;cursor:pointer}
-.tabs button.on{background:#141413;color:#faf9f5}
-.view{height:min(62vh,560px);overflow-y:auto;background:#141413;cursor:zoom-in;scrollbar-color:#3a3935 transparent}
-.view img{width:100%}
-.hint{font-size:13px;color:#b0aea5;margin-top:8px}
-
-
-/* traza carrusel */
-.tz{margin-top:clamp(40px,6vw,72px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:clamp(20px,4vw,48px);align-items:center}
-@media(max-width:900px){.tz{grid-template-columns:1fr}}
-.tz .tags span{background:transparent;border-color:#3a3935;color:#e8e6dc}
-.car{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:18px}
-.car button{flex:0 0 100%;scroll-snap-align:start;border:0;padding:0;background:#22221f;cursor:zoom-in;border-radius:18px;overflow:hidden;aspect-ratio:3/2}
-.car img{width:100%;height:100%;object-fit:cover}
-.car button.p img{object-fit:contain;background:#22221f}
-.cn{display:flex;align-items:center;gap:10px;margin-top:12px}
-.cn button{width:44px;height:44px;border-radius:50%;border:1.5px solid #3a3935;background:transparent;color:#faf9f5;font-size:20px;cursor:pointer}
-.cn span{font:500 13px 'Poppins',Arial,sans-serif;color:#b0aea5;margin-left:6px}
-
-
-/* instagram */
-.ig{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-@media(max-width:820px){.ig{grid-template-columns:1fr}.phone{max-width:300px;justify-self:center}}
-.phone{background:#141413;border-radius:36px;padding:10px;box-shadow:0 20px 50px rgba(20,20,19,.25)}
-.phone video{width:100%;aspect-ratio:9/16;border-radius:28px;background:#141413;display:block}
-.phone p{color:#b0aea5;font:500 13px 'Poppins',Arial,sans-serif;text-align:center;margin:10px 0 4px}
-.igh{display:flex;align-items:center;gap:14px;margin-bottom:16px;flex-wrap:wrap}
-.igh .av{width:56px;height:56px;border-radius:50%;background:var(--dk);display:grid;place-items:center;color:var(--lt);font:700 20px 'Poppins',Arial,sans-serif;outline:3px solid var(--or);outline-offset:2px}
-.igh b{font:700 17px 'Poppins',Arial,sans-serif;display:block}
-.igg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
-.igg button{border:0;padding:0;cursor:zoom-in;background:var(--soft);aspect-ratio:4/5;overflow:hidden;border-radius:6px;position:relative}
-.igg.sq button{aspect-ratio:1}
-.igg img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
-.igg button:hover img{transform:scale(1.04)}
-.igg button[hidden]{display:none}
-
-/* proyectos */
-.proj{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:10px}
-.pj{background:var(--soft);border-radius:20px;padding:22px;position:relative;overflow:hidden}
-.pj::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--c)}
-.pj .k{font-size:13px;font-weight:500;color:var(--mute)}
-.pj p{font-size:15.5px;margin:.4em 0 .8em}
-.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
-.edu b{font:700 15px 'Poppins',Arial,sans-serif;display:block}
-.edu span{font-size:15px;color:var(--mute)}
-
-/* contacto */
-.ct{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:28px 0}
-.ct a:hover,.ct button:hover{background:#2a2a27}
-.ct a,.ct button{display:block;width:100%;text-align:left;font:inherit;color:inherit;border:0;cursor:pointer;padding:20px;border-radius:18px;background:#22221f;text-decoration:none;border-top:4px solid var(--c)}
-.ct small{display:block;font:500 13px 'Poppins',Arial,sans-serif;color:#b0aea5;margin-bottom:4px}
-.ct strong{font:700 16px 'Poppins',Arial,sans-serif;overflow-wrap:anywhere}
-#ok{font:500 14px 'Poppins',Arial,sans-serif;color:var(--g2);margin-left:6px}
-footer{background:var(--dk);color:var(--g1);text-align:center;font-size:13px;padding:18px}
-
-/* visor */
-#lb{position:fixed;inset:0;z-index:50;background:rgba(20,20,19,.94);display:none;flex-direction:column}
-#lb.open{display:flex}
-#lb .bar3{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;color:#faf9f5}
-#lb .bar3 b{font:700 15px 'Poppins',Arial,sans-serif}
-#lb .bar3 div{display:flex;gap:8px}
-#lb .bar3 button{width:44px;height:44px;border-radius:50%;border:0;background:#22221f;color:#faf9f5;font-size:20px;cursor:pointer}
-#lb .pic{flex:1;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:0 16px 24px}
-#lb .pic img{max-width:min(1100px,100%);margin:auto;border-radius:12px;background:#faf9f5}
-#lb .pic.tall img{margin:0 auto}
-button:focus-visible,a:focus-visible{outline:3px solid var(--bl);outline-offset:2px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* ===== DESIGN.md · Supabase-inspired ===== */
-:root{--dk:#1c1c1c;--lt:#ffffff;--g1:#9a9a9a;--g2:#ededed;--or:#3ecf8e;--bl:#707070;--gr:#b2b2b2;
---bg:light-dark(#ffffff,#171717);--ink:light-dark(#171717,#ffffff);--soft:light-dark(#fafafa,#202020);--line:light-dark(#dfdfdf,#2e2e2e);--mute:light-dark(#707070,#9a9a9a)}
-.dark{background:#1c1c1c;color:#fff;--ink:#fff;--soft:#202020;--line:#2e2e2e;--mute:#9a9a9a;--bl:#9a9a9a;--gr:#707070}
-body{font:400 17px/1.55 'Figtree','Helvetica Neue',Helvetica,Arial,sans-serif}
-h1,h2,h3,.ps,nav,button,.chip,.k,.role,.tags span,.row b,.card .cap b,.edu b,.igh b,.ct small,.ct strong,.fig .k,header b,#cnt,.brw .url,.tabs button,.cn span,.phone p,.stage figcaption,#lb .bar3 b{font-family:'Figtree','Helvetica Neue',Helvetica,Arial,sans-serif!important}
-h1,h2,h3{font-weight:500}
-.hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.03em;line-height:1.05}
-h2{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.03em;line-height:1.1}
-h3{font-size:22px;font-weight:500;letter-spacing:-.01em}
-.sk h3,.row b,.card .cap b,.edu b{font-weight:500}
-.lead{font-size:clamp(18px,2vw,20px);color:var(--mute)}
-.dark .lead,.dark p{color:#d4d4d4}
-.role{font-weight:400;color:#b2b2b2}
-.fig .k{font-weight:500;letter-spacing:-.03em}
-.fig{border-top-width:1px;border-color:#2e2e2e}.fig:first-child{border-color:var(--or)}
-header{background:color-mix(in srgb,#1c1c1c 92%,transparent);border-bottom:1px solid #2e2e2e}
-header b{font-weight:500}
-header nav a{border-radius:6px;color:#b2b2b2}
-header nav a.on{background:#2e2e2e;color:#fff;box-shadow:inset 0 -2px 0 var(--or)}
-#dots button.on{background:var(--or);border-color:var(--or)}
-.btn{border-radius:6px;padding:8px 16px;min-height:40px;font-size:14px;font-weight:500;border-width:1px;border-color:var(--or);color:#171717}
-.btn:hover{background:#24b47e;border-color:#24b47e}
-.btn.o{border-color:#3e3e3e;color:#fff}.btn.o:hover{background:#2e2e2e}
-.stage{border-radius:16px;background:#fff}
-.stage .sw button{border-radius:6px;background:#ededed;font-weight:500}
-.sk{background:var(--bg);border:1px solid var(--line);border-top:1px solid var(--line);border-radius:12px;padding:24px}
-.sk:first-child{border-top:2px solid var(--or)}
-.tags span{border-radius:9999px;font-size:12px;padding:2px 10px;background:var(--soft);border-color:var(--line)}
-.row{border-radius:8px}
-.det{border-radius:0 12px 12px 0;border-left-width:2px}
-.chip{border-radius:6px;font-size:14px;border-width:1px;min-height:40px}
-.chip.on{background:#171717;border-color:#171717;color:#fff}
-.dark .chip.on{background:#fff;color:#171717}
-.card{border-radius:12px;background:#fff;border-color:#dfdfdf}
-.card:hover{transform:none;border-color:#c7c7c7;box-shadow:0 4px 16px rgba(0,0,0,.06)}
-.card .cap{border-top:1px solid #ededed;background:#fff}
-.card .cap span{color:#707070}
-.brw{border-radius:12px;background:#202020;border-color:#2e2e2e}
-.brw .top i,.brw .top i:nth-child(1),.brw .top i:nth-child(2),.brw .top i:nth-child(3){background:#3e3e3e}
-.brw .url{background:#1c1c1c;border-radius:6px}
-.tabs button{border-radius:6px}
-.tabs button.on{background:#2e2e2e;box-shadow:inset 0 -2px 0 var(--or)}
-.car,.car button{border-radius:12px}
-.cn button{border-radius:6px;border-width:1px}
-.pj{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:32px}
-.pj::before{width:0}
-.pj:first-child{border-top:2px solid var(--or)}
-.pj a{color:var(--ink);text-decoration-color:var(--or);text-underline-offset:3px}
-.ct a,.ct button{background:#202020;border:1px solid #2e2e2e;border-radius:12px;border-top-width:1px}
-.ct button#mail{border-top:2px solid var(--or)}
-.ct a:hover,.ct button:hover{background:#262626}
-.phone{border-radius:28px;box-shadow:0 12px 32px rgba(0,0,0,.12)}
-.phone video{border-radius:20px}
-.igh .av{outline-color:var(--or);font-weight:500}
-.igg button{border-radius:8px}
-footer{background:#1c1c1c;color:#9a9a9a;border-top:1px solid #2e2e2e;padding:32px 24px}
-#lb{background:rgba(23,23,23,.95)}
-#lb .bar3 button{border-radius:6px;background:#2e2e2e}
-button:focus-visible,a:focus-visible{outline-color:var(--or)}
-
-/* ===== anti-slop ===== */
-.dark section,.hero{position:relative}
-#inicio{background:radial-gradient(60% 50% at 80% 40%,rgba(62,207,142,.10),transparent 70%),#1c1c1c}
-.hero h1{font-size:clamp(44px,6.4vw,72px)}
-.hero .lead{color:#d4d4d4;font-size:clamp(18px,1.9vw,21px);max-width:34ch}
-.ficha{margin:28px 0;padding:0;border-top:1px solid #2e2e2e}
-.ficha div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid #2e2e2e}
-.ficha dt{color:#9a9a9a;font-size:14px}.ficha dd{margin:0;font-size:15px}
-.comp{position:relative;aspect-ratio:1/1;max-width:600px;width:100%;justify-self:end}
-.comp .brw{position:absolute;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.comp .brw img{display:block;width:100%}
-.comp .c1{left:0;top:4%;width:78%;z-index:2}
-.comp .c2{right:0;top:30%;width:66%;z-index:1;opacity:.9}
-.comp .c3{position:absolute;left:6%;bottom:2%;width:38%;margin:0;background:#fff;border-radius:12px;padding:10px 10px 6px;z-index:3;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-.comp .c3 img{border-radius:6px;aspect-ratio:4/3;object-fit:cover;width:100%;display:block}
-.comp .c3 figcaption{font-size:12px;color:#707070;padding:4px 2px 0}
-@media(max-width:820px){.comp{justify-self:center;max-width:460px}}
-.skills{display:block;border-top:1px solid var(--line)}
-.skr{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line);font-size:16px}
-.skr span:first-child{color:var(--mute);font-size:14px;padding-top:2px}
-@media(max-width:520px){.skr{grid-template-columns:1fr;gap:2px}}
-.proj{display:block;border-top:1px solid var(--line)}
-.pjr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) minmax(0,12em);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);align-items:start}
-.pjr h3{margin:0 0 2px;font-size:22px}.pjr .k{font-size:13px;color:var(--mute)}
-.pjr p{margin:0;font-size:16px;color:var(--mute)}
-.pjr>div:last-child{text-align:right}@media(max-width:760px){.pjr>div:last-child{text-align:left}}
-.pjr a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--or);white-space:nowrap;font-size:15px}
-@media(max-width:760px){.pjr{grid-template-columns:1fr;gap:8px}}
-.big{display:block;background:none;border:0;padding:0;margin:8px 0 4px;color:#fff;font:500 clamp(26px,4.6vw,52px)/1.1 'Figtree',Arial,sans-serif;letter-spacing:-.03em;cursor:copy;text-align:left;overflow-wrap:anywhere;border-bottom:2px solid var(--or)}
-.big:hover{color:#3ecf8e}
-#ok{display:block;min-height:22px;margin:8px 0 0;color:#3ecf8e;font-size:14px}
-.links{list-style:none;padding:0;margin:28px 0 0;display:flex;flex-wrap:wrap;gap:8px 28px}
-.links a{color:#d4d4d4;text-decoration:none;font-size:16px}.links a:hover{color:#fff}
-.card .cap{border-top:0;padding-top:4px}
-.card{border-color:#ededed}
-.sk:first-child,.pj:first-child{border-top:1px solid var(--line)}
-
-/* ecodena */
-.eco-sub{color:var(--mute);font-size:15px;margin-top:-6px}
-.eco{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:28px 0}
-@media(max-width:760px){.eco{grid-template-columns:1fr}}
-.kpi{border:1px solid var(--line);border-radius:12px;padding:24px}
-.kpi h3{font-size:15px;color:var(--mute);margin-bottom:16px;font-weight:400}
-.hb{display:grid;grid-template-columns:7.5em minmax(0,1fr) 6.5em;gap:12px;align-items:center;margin:8px 0;font-size:14px}
-.hb span{color:var(--mute)}.hb b{font-weight:500;text-align:right}
-.hb div{height:12px;background:var(--soft);border-radius:6px;overflow:hidden}
-.hb i{display:block;height:100%;background:#b2b2b2;border-radius:6px}.hb i.g{background:var(--or)}
-.big2{font-size:clamp(36px,4.4vw,52px);font-weight:500;letter-spacing:-.03em;margin:18px 0 0;line-height:1}
-.big2 small{font-size:15px;letter-spacing:0;color:var(--mute);font-weight:400;margin-left:6px}
-.ecol{border-top:1px solid var(--line)}
-
-.more{margin-top:clamp(48px,7vw,80px);border-top:1px solid #2e2e2e;padding-top:clamp(28px,4vw,40px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:start}
-@media(max-width:760px){.more{grid-template-columns:1fr}}
-.more .brw img{width:100%;display:block}
-.mr{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:16px 0;border-bottom:1px solid #2e2e2e}
-.mr b{font-weight:500;font-size:18px}.mr span{color:#a3a3a3;font-size:15px}
-.mr a{color:#fff;text-decoration:none;border-bottom:1px solid var(--or);justify-self:start;font-size:15px}
-.arch{margin-top:clamp(48px,7vw,80px);border-top:1px solid #2e2e2e;padding-top:clamp(28px,4vw,40px)}
-.archg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
-@media(max-width:760px){.archg{grid-template-columns:1fr}}
-.archg button{all:unset;cursor:zoom-in;display:block}
-.archg button:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:12px}
-.archg .im{display:block;border:1px solid #2e2e2e;border-radius:12px;overflow:hidden;aspect-ratio:16/10;background:#202020}
-.archg img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
-.archg b{display:block;font-weight:500;margin:12px 0 2px;font-size:16px}
-.archg span.d{display:block;color:#9a9a9a;font-size:14px;line-height:1.45}
-
-.certs{border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px}
-@media(max-width:760px){.certs{grid-template-columns:1fr}}
-.cr{display:grid;grid-template-columns:6.5em minmax(0,1fr);column-gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
-.cr span:first-child{grid-row:span 2;color:var(--mute);font-size:14px;padding-top:2px}
-.cr b{font-weight:500;font-size:16px}
-.cr span:last-child{color:var(--mute);font-size:14px}
-
-section.soft{background:var(--soft)}
-.gdg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:20px}
-@media(max-width:760px){.gdg{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.gdg button{all:unset;cursor:zoom-in;display:block}
-.gdg button:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:12px}
-.gdg img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:12px;display:block;border:1px solid var(--line)}
-.gdg span{display:block;font-size:14px;color:var(--mute);margin-top:8px}
-.grid.lim>.card:nth-child(n+7){display:none}
-.more3{margin-top:24px}
-section.soft .card{background:#fff}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Inter+Tight:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<a class="skip" href="#main">Saltar al contenido</a>
 
-<header>
-  <b>F. J. Dorado</b>
-  <nav id="nav"></nav>
-  <span id="cnt">1 / 7</span>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="img/logo-simbolo.png" alt="" width="35" height="28">Fran Dorado</a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#3d">3D</a>
+      <a href="#stack">Stack</a>
+      <a href="#formacion">Formación</a>
+    </nav>
+    <a class="ulink" href="#contacto">Escríbeme ↗</a>
+  </div>
 </header>
-<div id="dots" aria-label="Diapositivas"></div>
 
-<!-- 1 · Portada -->
-<section id="inicio" class="dark" data-t="Inicio">
-  <div class="w hero">
-    <div>
-      <h1>Francisco J. Dorado</h1>
-      <p class="lead">Diseño y programo webs desde Sevilla: UX/UI, frontend, full stack y SEO técnico. Cofundé OICHES, que desarrollo con Next.js, Node.js y MySQL, y llevé yo solo la tienda online de Ecodena a multiplicar sus ventas por 4,5.</p>
-      <dl class="ficha">
-        <div><dt>Ahora</dt><dd>Cofundador y full stack en OICHES · freelance</dd></div>
-        <div><dt>Stack</dt><dd>React, Next.js, Node.js, WordPress, Figma</dd></div>
-        <div><dt>También</dt><dd>SEO técnico, UX/UI, diseño gráfico</dd></div>
-      </dl>
-      <div class="cta">
-        <a class="btn" href="#webs">Ver webs</a>
-        <a class="btn o" href="#contacto">Contacto</a>
+<main id="main">
+<div class="hero" id="inicio">
+  <div class="wrap">
+    <div class="side" aria-hidden="true"><span>Diseñador UX/UI · Front-end</span><i></i></div>
+    <div class="copy">
+      <div class="stats">
+        <div><b>20+</b><span>años haciendo webs</span></div>
+        <div><b>×4,5</b><span>ventas de la tienda de Ecodena en un año</span></div>
       </div>
+      <h1>Hola</h1>
+      <p class="sub">— Soy Fran, diseñador UX/UI y desarrollador front-end y full stack</p>
+      <p class="lead">Desde Sevilla. Me gusta estar en todo el camino: entender el problema, diseñarlo en Figma, programarlo y cuidar que Google lo encuentre.</p>
+      <div class="cta"><a class="ulink" href="#proyectos">Ver proyectos ↗</a><a class="ulink" href="CV_Francisco_Dorado_ATS.pdf">CV en PDF ↓</a></div>
     </div>
-    <div class="comp" aria-hidden="true">
-      <div class="brw c1"><div class="top"><i></i><i></i><i></i><span class="url">oiches.com</span></div><img src="img/hero-oiches.jpg" alt=""></div>
-      <div class="brw c2"><div class="top"><i></i><i></i><i></i><span class="url">soundlife</span></div><img src="img/hero-soundlife.jpg" alt=""></div>
-      <figure class="c3 ph"><img src="img/traza-movil-presupuesto.jpg" alt=""><figcaption>Traza Estudio Láser · presupuesto en móvil</figcaption></figure>
-    </div>
+    <div class="portrait"><img src="img/foto-fran-bn.jpg" width="900" height="1118" alt="Retrato en blanco y negro de Francisco J. Dorado"></div>
   </div>
-</section>
-
-<!-- 2 · Perfil -->
-<section id="perfil" data-t="Perfil">
-  <div class="w two">
-    <div>
-      <h2>Perfil</h2>
-      <p class="lead">Llevo una web de la idea al despliegue: diseño la interfaz en Figma, la programo, la posiciono y la mantengo.</p>
-      <p>En Ecodena, una empresa de tratamiento de aguas, llevé yo solo toda el área digital: la tienda online que creé en 2019 multiplicó sus ventas por 4,5 en un año. En OICHES pasé la web de CSR a SSR con Next.js para que Google la indexara, e integré pagos con Stripe y despliegues con GitHub Actions.</p>
-      <p class="sub">Sevilla, España · Español nativo · Inglés técnico profesional</p>
-    </div>
-    <div class="skills" id="skills"></div>
-  </div>
-</section>
-
-<!-- 3 · Trayectoria -->
-<section id="trayectoria" class="dark" data-t="Trayectoria">
-  <div class="w">
-    <h2>Trayectoria</h2>
-    <p class="sub">Toca una etapa para ver el detalle.</p>
-    <div class="tl">
-      <div class="yr"><span>2003</span><span>2007</span><span>2011</span><span>2015</span><span>2019</span><span>2023</span></div>
-      <div id="rows"></div>
-    </div>
-    <div class="det" id="det" aria-live="polite"></div>
-  </div>
-</section>
-
-<!-- Ecodena -->
-<section id="ecodena" data-t="Ecodena">
-  <div class="w">
-    <h2>Responsable único de web, ecommerce, SEO y diseño</h2>
-    <p class="eco-sub">Ecodena · 2013–2024</p>
-    <p class="lead" style="color:var(--mute)">Único profesional a cargo de toda el área digital y gráfica de una empresa de tratamiento de aguas, sin departamento ni equipo de apoyo.</p>
-    <div class="eco">
-      <div class="kpi">
-        <h3>Ventas de la tienda online, primer año</h3>
-        <div class="hb"><span>Al abrir</span><div><i style="width:22.2%"></i></div><b>≈ 30.000 €</b></div>
-        <div class="hb"><span>Un año después</span><div><i class="g" style="width:100%"></i></div><b>135.000 €</b></div>
-        <p class="big2">×4,5 <small>+350 %</small></p>
-      </div>
-      <div class="kpi">
-        <h3>Búsquedas en primera página de Google</h3>
-        <div class="hb"><span>2022</span><div><i style="width:44.4%"></i></div><b>55</b></div>
-        <div class="hb"><span>2024</span><div><i class="g" style="width:100%"></i></div><b>124</b></div>
-        <p class="big2">1.º <small>en "depuradoras de aguas residuales"</small></p>
-      </div>
-    </div>
-    <div class="ecol">
-      <div class="skr"><span>Ecommerce</span><span>Creé la tienda online en 2019 y multipliqué sus ventas por 4,5 en un año, de unos 30.000 € a 135.000 € (+350 %).</span></div>
-      <div class="skr"><span>SEO</span><span>Primer puesto en Google en "depuradoras de aguas residuales", de 55 a 124 búsquedas en primera página (2022–2024) y +50 % de tráfico orgánico estimado (2021–2024).</span></div>
-      <div class="skr"><span>Web</span><span>Migré la web corporativa a WordPress y WooCommerce, con Divi y Rank Math.</span></div>
-      <div class="skr"><span>Diseño técnico</span><span>Elaboré los planos y modelos 3D de los productos.</span></div>
-      <div class="skr"><span>Diseño gráfico y contenidos</span><span>Diseñé la imagen de la web y los materiales de la empresa, y publiqué los artículos del blog.</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- 5 · Webs -->
-<section id="webs" class="dark" data-t="Webs">
-  <div class="w">
-    <h2>Webs</h2>
-    <p>Desplázate dentro de cada navegador para recorrer la página completa, o tócala para abrirla a pantalla completa. Más abajo, los mockups de Traza Estudio Láser.</p>
-    <div class="sites" id="sites"></div>
-    <div class="tz">
-      <div>
-        <h3 style="font-size:clamp(24px,3vw,32px)">Traza Estudio Láser</h3>
-        <p>Web para un estudio de grabado y corte láser: home para particulares, área B2B de regalos corporativos y señalética, portfolio filtrable y formulario de presupuesto pensado para móvil.</p>
-        <div class="tags"><span>WordPress</span><span>Divi 5</span><span>Child theme</span><span>Sistema de diseño</span><span>CPT</span><span>SEO técnico</span></div>
-        <p class="hint" style="margin-top:14px"><a href="https://trazaestudiolaser.es">trazaestudiolaser.es</a></p>
-      </div>
-      <div>
-        <div class="car" id="car" tabindex="0" aria-label="Mockups de Traza Estudio Láser"></div>
-        <div class="cn"><button id="cp" aria-label="Anterior">‹</button><button id="cx" aria-label="Siguiente">›</button><span id="ci"></span></div>
-      </div>
-    </div>
-    <div class="more">
-      <div>
-        <h3 style="font-size:clamp(22px,2.6vw,28px)">Más webs para clientes</h3>
-        <div class="mr"><b>Bufete Camino y Sevillano</b><span>Abogados, asesoría y gestoría en Gines (Sevilla). Desarrollo web corporativo y creación de contenido estratégico.</span><a href="https://www.bufetecaminoysevillano.es">bufetecaminoysevillano.es ↗</a></div>
-        <div class="mr"><b>Grupo Macarro</b><span>Desarrollo y diseño web orientado a conversión.</span></div>
-        <div class="mr"><b>SolarSevilla</b><span>Desarrollo y diseño web orientado a conversión.</span></div>
-      </div>
-      <div class="brw"><div class="top"><i></i><i></i><i></i><span class="url">bufetecaminoysevillano.es</span></div><img loading="lazy" src="img/web-bufete-home.jpg" alt="Home de Bufete Camino y Sevillano"></div>
-    </div>
-    <div class="arch">
-      <h3 style="font-size:clamp(22px,2.6vw,28px)">Antes: webs de 2003 a 2010</h3>
-      <p>Mis primeras webs, maquetadas a mano en HTML y CSS cuando trabajaba en estudios de arquitectura y para la Administración.</p>
-      <div class="archg" id="archg"></div>
-    </div>
-  </div>
-</section>
-
-<!-- Instagram -->
-<section id="instagram" data-t="Instagram">
-  <div class="w">
-    <h2>Instagram de OICHES</h2>
-    <p>Diseño las piezas de la cuenta de OICHES: carruseles para explicar la plataforma, la cobertura del Concierto Oiches 2025 en Viveiro y un reel hecho con IA.</p>
-    <div class="ig">
-      <div class="phone">
-        <video id="vid" src="img/ig-video-ia.mp4" poster="img/ig-video-ia-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo promocional con IA del Concierto Oiches"></video>
-        <p>Reel · vídeo con IA</p>
-      </div>
-      <div>
-        <div class="igh"><span class="av">O</span><span><b>@oiches_musica</b><a class="sub" href="https://www.instagram.com/oiches_musica/">instagram.com/oiches_musica</a></span></div>
-        <div class="bar2" id="figs" role="group" aria-label="Filtrar publicaciones"></div>
-        <div class="igg" id="igg"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Diseño gráfico -->
-<section id="grafico" data-t="Gráfico" class="soft">
-  <div class="w">
-    <h2>Diseño gráfico</h2>
-    <p>Cartas de precios para un salón de peluquería y estética: tres propuestas de acuarela para el mostrador y su adaptación al caballete de calle, al escaparate y a la carta de estética.</p>
-    <div class="gdg" id="gdg"></div>
-  </div>
-</section>
-
-<!-- 4 · 3D -->
-<section id="render3d" data-t="3D">
-  <div class="w">
-    <h2>Visualización 3D</h2>
-    <p>Mi primera etapa y un apoyo que sigo usando: renders para catálogos de depuradoras, concursos de arquitectura en GDP (2005–2009) e interiorismo. En mareaviva, el render y el local terminado, uno al lado del otro.</p>
-    <div class="bar2" id="f3d" role="group" aria-label="Filtrar renders"></div>
-    <div class="grid lim" id="g3d"></div>
-    <button class="btn o more3" id="more3" type="button">Ver los 19 renders</button>
-  </div>
-</section>
-
-<!-- 6 · Proyectos -->
-<section id="proyectos" data-t="Proyectos" class="soft">
-  <div class="w">
-    <h2>Proyectos y formación</h2>
-    <div class="proj" id="proj"></div>
-    <h2 id="formacion" style="margin-top:clamp(48px,7vw,80px)">Formación y certificaciones</h2>
-    <div class="certs"><div class="cr"><span>Nov 2025</span><b>React Foundations for Next.js</b><span>Vercel</span></div><div class="cr"><span>Oct 2025</span><b>Next.js SEO Fundamentals</b><span>Vercel</span></div><div class="cr"><span>Sep 2025</span><b>Server Side Rendering (Gatsby y NestJS)</b><span>HACK A BOSS · 20 h</span></div><div class="cr"><span>Jun 2025</span><b>Programación en Python</b><span>HACK A BOSS · 24 h</span></div><div class="cr"><span>May 2025</span><b>Introducción a TypeScript</b><span>HACK A BOSS · 24 h</span></div><div class="cr"><span>May 2025</span><b>Construir un producto desde 0</b><span>HACK A BOSS · 9 h</span></div><div class="cr"><span>Abr 2025</span><b>Soft Skills</b><span>HACK A BOSS · 10 h</span></div><div class="cr"><span>Abr 2025</span><b>GitHub</b><span>HACK A BOSS · 18 h</span></div><div class="cr"><span>Mar 2025</span><b>Primeros pasos con UX/UI</b><span>HACK A BOSS · 40 h</span></div><div class="cr"><span>Dic 2024</span><b>Metodologías de trabajo y gestión de proyectos</b><span>HACK A BOSS · 20 h</span></div><div class="cr"><span>May 2024</span><b>Bootcamp de Programación Web Full Stack JavaScript</b><span>HACK A BOSS · 256 h</span></div><div class="cr"><span>2009–2010</span><b>Formación Técnica Web</b><span>IES Ramiro de Maeztu</span></div></div>
-  </div>
-</section>
-
-<!-- 7 · Contacto -->
-<section id="contacto" class="dark" data-t="Contacto">
-  <div class="w">
-    <h2>Contacto</h2>
-    <p class="lead">Busco proyectos frontend, full stack o de SEO técnico, en remoto o en Sevilla.</p>
-    <button id="mail" class="big">franciscojdorado@gmail.com</button><span id="ok" aria-live="polite"></span>
-    <ul class="links">
-      <li><a href="https://www.linkedin.com/in/fran-j-dorado-ramirez/">LinkedIn ↗</a></li>
-      <li><a href="https://github.com/3dmnt">GitHub ↗</a></li>
-      <li><a href="https://oiches.com">oiches.com ↗</a></li>
-      <li><a href="https://marvick.es">Blog · marvick.es ↗</a></li>
-      <li><a href="https://www.instagram.com/oiches_musica/">Instagram OICHES ↗</a></li>
-    </ul>
-  </div>
-</section>
-<footer>Francisco J. Dorado Ramírez · Sevilla · <a href="#inicio">Volver arriba</a></footer>
-
-<div id="lb" role="dialog" aria-modal="true" aria-label="Visor de imagen">
-  <div class="bar3"><b id="lbT"></b><div><button id="lbP" aria-label="Anterior">‹</button><button id="lbN" aria-label="Siguiente">›</button><button id="lbX" aria-label="Cerrar">×</button></div></div>
-  <div class="pic" id="lbPic"><img id="lbImg" alt=""></div>
 </div>
 
+<section id="sobre-mi" aria-labelledby="h-about">
+  <div class="wrap about">
+    <div class="reveal">
+      <h2 id="h-about">Sobre mí</h2>
+      <p class="intro">Empecé en 2003 maquetando webs y editando vídeo. Hoy diseño interfaces y las programo con React, Next.js y Node.js. Prefiero las soluciones que se entienden a la primera.</p>
+    </div>
+    <div class="kcard reveal">
+      <div class="ico" aria-hidden="true">↗</div>
+      <b>1.º</b>
+      <p>en Google para "depuradoras de aguas residuales" con la web de Ecodena, donde llevaba yo solo toda la parte digital.</p>
+    </div>
+    <div class="points reveal">
+      <div><span aria-hidden="true">✦</span><p>Ahora soy cofundador de OICHES, una plataforma para la música independiente, y hago webs como freelance.</p></div>
+      <div><span aria-hidden="true">◎</span><p>Trabajo cerca de quien me encarga el proyecto. Me importa más que la web funcione y se encuentre que lucirme con efectos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" aria-labelledby="h-proy" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div><p class="dot">Proyectos</p><h2 id="h-proy" style="margin-top:14px">Tres proyectos, contados en corto</h2></div>
+      <div><p>Qué problema había, qué hice yo, qué decidí y en qué quedó. Elige uno o baja a cada caso.</p></div>
+    </div>
+  </div>
+  <div class="wrap">
+    <ul class="pgrid" aria-label="Índice de proyectos">
+      <li class="big"><a href="#oiches"><figure><img src="img/hero-oiches.jpg" alt="" loading="lazy"><span class="go" aria-hidden="true">↗</span></figure><div class="pmeta"><span class="n">01</span><h3>OICHES</h3><small>Cofundador · full stack</small></div></a></li>
+      <li><a href="#traza"><figure><img src="img/traza-home-1.jpg" alt="" loading="lazy"><span class="go" aria-hidden="true">↗</span></figure><div class="pmeta"><span class="n">02</span><h3>Traza Estudio Láser</h3><small>Diseño y desarrollo</small></div></a></li>
+      <li><a href="#soundlife"><figure><img src="img/hero-soundlife.jpg" alt="" loading="lazy"><span class="go" aria-hidden="true">↗</span></figure><div class="pmeta"><span class="n">03</span><h3>SoundLife</h3><small>Diseño y desarrollo web</small></div></a></li>
+    </ul>
+    <div class="cases">
+
+      <article class="case" id="oiches">
+        <div class="media"><img class="solo" src="img/hero-oiches.jpg" alt="Página de inicio de OICHES" loading="lazy" width="1000" height="640"></div>
+        <div>
+          <h3>OICHES</h3>
+          <p class="k">2023 – hoy · Cofundador</p>
+          <ul class="pills"><li>Next.js</li><li>React</li><li>Node.js</li><li>MySQL</li><li>Tailwind CSS</li><li>Stripe</li><li>GitHub Actions</li></ul>
+          <dl>
+            <div><dt>Problema</dt><dd>Artistas, salas y profesionales de la música independiente en España no tenían un sitio común donde encontrarse.</dd></div>
+            <div><dt>Mi papel</dt><dd>Cofundador. Diseño de la interfaz, desarrollo full stack, redes sociales e identidad gráfica.</dd></div>
+            <div><dt>Decisiones</dt><dd>Pasar la web de renderizado en cliente a SSR con Next.js para que cargue antes y se indexe. Suscripciones con Stripe, mensajería, panel de administración, anuncios "Se busca" y despliegues automáticos con GitHub Actions.</dd></div>
+            <div><dt>Resultado</dt><dd>La plataforma está en marcha en oiches.com y en septiembre de 2025 organizamos el Concierto Oiches 2025.</dd></div>
+          </dl>
+          <a class="ulink" href="https://oiches.com">oiches.com ↗</a>
+        </div>
+      </article>
+
+      <section class="igb" aria-labelledby="h-ig">
+        <div class="igb-head">
+          <div><p class="k">OICHES · redes sociales</p><h3 id="h-ig">También llevo su Instagram</h3></div>
+          <p>Diseño las piezas de la cuenta: carruseles que explican cómo funciona la plataforma, la cobertura del Concierto Oiches 2025 y un reel hecho con IA.</p>
+          <a class="ulink" href="https://www.instagram.com/oiches_musica/">@oiches_musica ↗</a>
+        </div>
+        <div class="igb-body">
+          <figure class="reel"><video src="img/ig-video-ia.mp4" poster="img/ig-video-ia-poster.jpg" controls playsinline preload="none" aria-label="Reel del Concierto Oiches hecho con IA"></video><figcaption>Reel · vídeo con IA</figcaption></figure>
+          <ul class="igg">
+          <li><img src="img/ig-oficios-1.jpg" alt="Carrusel: un concierto son 11 oficios" loading="lazy" width="680" height="850"></li>
+          <li><img src="img/ig-oficios-2.jpg" alt="Carrusel: quién toca, artistas y agencias" loading="lazy" width="680" height="850"></li>
+          <li><img src="img/ig-se-busca.jpg" alt="Carrusel: cómo escribir un anuncio Se busca" loading="lazy" width="680" height="850"></li>
+          <li><img src="img/ig-tip-2.jpg" alt="Carrusel: cuenta qué das y qué buscas" loading="lazy" width="680" height="850"></li>
+          <li><img src="img/ig-concierto-1.jpg" alt="Concierto Oiches 2025, cartel de Andrei La Ley" loading="lazy" width="680" height="850"></li>
+          <li><img src="img/ig-concierto-4.jpg" alt="Concierto Oiches 2025, publicación del evento" loading="lazy" width="680" height="850"></li>
+          </ul>
+        </div>
+      </section>
+
+      <article class="case" id="traza">
+        <div class="media"><img src="img/traza-home-1.jpg" alt="Web de Traza Estudio Láser en un portátil" loading="lazy" width="1400" height="933"><img src="img/traza-movil-presupuesto.jpg" alt="Formulario de presupuesto de Traza en el móvil" loading="lazy" width="1400" height="933"></div>
+        <div>
+          <h3>Traza Estudio Láser</h3>
+          <p class="k">2024 – hoy · Diseño y desarrollo</p>
+          <ul class="pills"><li>WordPress</li><li>Divi 5</li><li>Child theme</li><li>CPT</li><li>SEO técnico</li></ul>
+          <dl>
+            <div><dt>Problema</dt><dd>Un estudio de grabado y corte láser que vende a particulares y a empresas necesitaba una web que hablara a los dos.</dd></div>
+            <div><dt>Mi papel</dt><dd>Diseño y desarrollo completos.</dd></div>
+            <div><dt>Decisiones</dt><dd>Child theme de Divi 5 con un sistema de diseño propio, área B2B para regalos corporativos y señalética, portfolio filtrable con tipos de contenido personalizados y un formulario de presupuesto cómodo en el móvil. Textos legales RGPD y SEO técnico desde el principio.</dd></div>
+            <div><dt>Resultado</dt><dd>Web publicada en trazaestudiolaser.es.</dd></div>
+          </dl>
+          <a class="ulink" href="https://trazaestudiolaser.es">trazaestudiolaser.es ↗</a>
+        </div>
+      </article>
+
+      <article class="case" id="soundlife">
+        <div class="media"><img class="solo" src="img/hero-soundlife.jpg" alt="Web de SoundLife, sección de pantallas LED" loading="lazy" width="1000" height="640"></div>
+        <div>
+          <h3>SoundLife</h3>
+          <p class="k">Diseño y desarrollo web</p>
+          <ul class="pills"><li>Diseño web</li><li>UX/UI</li><li>WordPress</li><li>SEO</li></ul>
+          <dl>
+            <div><dt>Problema</dt><dd>Una empresa de sonido, iluminación y pantallas LED para eventos en Sevilla necesitaba enseñar bien sus servicios.</dd></div>
+            <div><dt>Mi papel</dt><dd>Diseño y desarrollo de la web.</dd></div>
+            <div><dt>Decisiones</dt><dd>Fotografía oscura de escenario a pantalla completa y una página por servicio, para que quien busca pantallas LED llegue directo a lo suyo.</dd></div>
+            <div><dt>Resultado</dt><dd>Web publicada en soundlife.es, con secciones de empresa y de servicios.</dd></div>
+          </dl>
+          <a class="ulink" href="https://soundlife.es/">soundlife.es ↗</a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" aria-labelledby="h-exp">
+  <div class="wrap">
+    <div class="sec-head split">
+      <div><p class="dot">Experiencia</p><h2 id="h-exp" style="margin-top:14px">Mi camino, de 2003 a hoy</h2></div>
+      <div><p>Más de 20 años entre diseño gráfico, webs, ecommerce y SEO. Abre cada etapa para ver el detalle.</p></div>
+    </div>
+    <div class="jobs">
+      <details class="job reveal"><summary><div><h3>Freelance</h3><span class="when">2016 – hoy</span></div><p class="what">Desarrollador web y consultor SEO</p><ul class="pills"><li>Web</li><li>SEO</li></ul></summary>
+        <div class="more"><p>Webs a medida con React, Node.js y WordPress, SEO técnico y UX/UI orientado a conversión. Clientes como Traza Estudio Láser, immune.institute, JG-Eventos, Bufete Camino y Sevillano, Grupo Macarro y SolarSevilla.</p></div></details>
+      <details class="job reveal"><summary><div><h3>Ecodena</h3><span class="when">2013 – 2024</span></div><p class="what">Responsable único de web, ecommerce, SEO y diseño</p><ul class="pills"><li>Ecommerce</li><li>SEO</li></ul></summary>
+        <div class="more"><p>Única persona a cargo de lo digital y lo gráfico en una empresa de tratamiento de aguas. Creé la tienda online en 2019 y sus ventas pasaron de unos 30.000 € a 135.000 € en un año. Primer puesto en Google para "depuradoras de aguas residuales" y de 55 a 124 búsquedas en primera página entre 2022 y 2024. Migración a WordPress y WooCommerce, planos y modelos 3D de producto, diseño gráfico y blog.</p></div></details>
+      <details class="job reveal"><summary><div><h3>Soluziona / Endesa</h3><span class="when">2010</span></div><p class="what">Técnico web y maquetador CSS</p><ul class="pills"><li>HTML</li><li>CSS</li></ul></summary>
+        <div class="more"><p>Mantenimiento y mejoras de HTML y CSS en la intranet corporativa.</p></div></details>
+      <details class="job reveal"><summary><div><h3>GDP Arquitectura</h3><span class="when">2005 – 2009</span></div><p class="what">Diseñador gráfico e infoarquitectura 3D</p><ul class="pills"><li>Diseño gráfico</li><li>3D</li></ul></summary>
+        <div class="more"><p>Renders, logotipos y presentaciones para concursos públicos y privados, con clientes como Real Madrid, McDonald's, CSIC y Ayuntamiento de Madrid.</p></div></details>
+      <details class="job reveal"><summary><div><h3>GFI España · SAMUR-PC</h3><span class="when">2003 – 2004</span></div><p class="what">Diseñador web y edición de vídeo en prensa</p><ul class="pills"><li>Web</li><li>Vídeo</li></ul></summary>
+        <div class="more"><p>Área de comunicación y prensa: web interna, fotografía, vídeo para informativos de televisión y maquetación de la revista Clave-20.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<section id="3d" aria-labelledby="h-3d" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center"><p class="dot">Visualización 3D</p><h2 id="h-3d">También pienso en tres dimensiones</h2><p>Mi primera etapa y una herramienta que sigo usando: renders para concursos de arquitectura en GDP, interiorismo y los catálogos de producto de Ecodena.</p></div>
+    <div class="g3d">
+      <figure class="reveal w5"><img src="img/3d-pabellon-salamanca-1.jpg" alt="Render del interior de un pabellón deportivo en Salamanca" loading="lazy"><figcaption>Pabellón deportivo, Salamanca · GDP</figcaption></figure>
+      <figure class="reveal w7 ct"><img src="img/3d-interiorismo-mareavina.jpg" alt="Restaurante mareaviva: render junto a fotos del local terminado" loading="lazy"><figcaption>Restaurante mareaviva · render y local real</figcaption></figure>
+      <figure class="reveal w7 ct"><img src="img/3d-depuradora-arqueta.jpg" alt="Render técnico de una depuradora con arqueta" loading="lazy"><figcaption>Depuradora · catálogo de Ecodena</figcaption></figure>
+      <figure class="reveal w5"><img src="img/3d-maqueta-madera.jpg" alt="Maqueta de madera para un concurso de arquitectura" loading="lazy"><figcaption>Maqueta para concurso · GDP</figcaption></figure>
+      <figure class="reveal w4"><img src="img/3d-exterior-patio.jpg" alt="Render de un patio con galería" loading="lazy"><figcaption>Patio y galería · GDP</figcaption></figure>
+      <figure class="reveal w4"><img src="img/3d-oficinas-interior.jpg" alt="Renders de interiorismo de oficinas" loading="lazy"><figcaption>Interiorismo de oficinas · GDP</figcaption></figure>
+      <figure class="reveal w4 ct"><img src="img/3d-filtro-verde.jpg" alt="Esquema 3D de un sistema de filtro verde" loading="lazy"><figcaption>Filtro verde · Ecodena</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="stack" aria-labelledby="h-stack" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head center"><p class="dot">Stack</p><h2 id="h-stack">Con qué trabajo</h2><p>Sin porcentajes: herramientas que uso en proyectos reales.</p></div>
+    <div class="stack">
+      <div class="reveal"><h3>Diseño</h3><ul><li>Figma</li><li>UX/UI</li><li>Diseño gráfico</li><li>Photoshop</li><li>Illustrator</li><li>Fotografía</li><li>Vídeo</li><li>3ds Max</li><li>V-Ray</li><li>AutoCAD</li></ul></div>
+      <div class="reveal"><h3>Front</h3><ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js (SSR)</li><li>Tailwind CSS</li></ul></div>
+      <div class="reveal"><h3>Back</h3><ul><li>Node.js</li><li>Express</li><li>NestJS</li><li>MySQL</li><li>APIs REST</li><li>Stripe</li><li>WordPress</li><li>WooCommerce</li><li>Git</li><li>GitHub Actions</li></ul></div>
+      <div class="reveal"><h3>SEO</h3><ul><li>SEO técnico</li><li>Core Web Vitals</li><li>Rank Math</li><li>Google Analytics</li><li>Google Ads</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="formacion" aria-labelledby="h-edu" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><p class="dot">Formación</p><h2 id="h-edu">Formación e idiomas</h2></div>
+    <div class="edu">
+      <div class="rows">
+        <div class="row"><p class="meta">2024</p><div><h3>Bootcamp de Programación Web Full Stack JavaScript</h3><p>HACK A BOSS · 256 h · certificado en mayo de 2024</p></div></div>
+        <div class="row"><p class="meta">2024 – 2025</p><div><h3>Formación continua en HACK A BOSS</h3><p>Primeros pasos con UX/UI (40 h), TypeScript (24 h), Python (24 h), Server Side Rendering con Gatsby y NestJS (20 h), Metodologías y gestión de proyectos (20 h), GitHub (18 h), Soft Skills (10 h) y Construir un producto desde 0 (9 h).</p></div></div>
+        <div class="row"><p class="meta">2025</p><div><h3>Vercel</h3><p>React Foundations for Next.js y Next.js SEO Fundamentals.</p></div></div>
+        <div class="row"><p class="meta">2009 – 2010</p><div><h3>Formación Técnica Web</h3><p>IES Ramiro de Maeztu, Madrid</p></div></div>
+      </div>
+      <div class="rows">
+        <div class="row" style="grid-template-columns:1fr"><div><h3>Español</h3><p>Nativo</p></div></div>
+        <div class="row" style="grid-template-columns:1fr"><div><h3>Inglés</h3><p>Técnico, nivel B1</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="contacto" aria-labelledby="h-con">
+  <div class="wrap">
+    <div class="bar"><a class="brand" href="#inicio"><img src="img/logo-simbolo.png" alt="" width="35" height="28">Fran Dorado</a><a class="ulink" href="mailto:franciscojdorado@gmail.com">Escríbeme ↗</a></div>
+    <div class="mid">
+      <ul><li><a href="https://github.com/3dmnt">GitHub</a></li><li><a href="https://www.linkedin.com/in/fran-j-dorado-ramirez/">LinkedIn</a></li></ul>
+      <div class="lead"><h2 id="h-con" class="dot" style="justify-content:center;font-size:var(--fs-sm);color:var(--night-muted)">Contacto</h2><p>Busco proyectos y equipos de front-end, full stack o UX/UI, en remoto o en Sevilla.</p><a class="mail" href="mailto:franciscojdorado@gmail.com">franciscojdorado@gmail.com</a></div>
+      <ul class="r"><li><a href="https://marvick.es">marvick.es</a></li><li><a href="CV_Francisco_Dorado_ATS.pdf">CV en PDF</a></li></ul>
+    </div>
+  </div>
+  <p class="ghost" aria-hidden="true">DORADO</p>
+  <p class="copy">© 2026 Francisco J. Dorado · Hecho a mano en HTML y CSS</p>
+</footer>
+
 <script>
-{
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const C=['var(--or)','var(--bl)','var(--gr)'];/* tokens Supabase: verde único + grises */
-
-/* competencias */
-const sk=[
- ['Frontend',['React','Next.js (SSR)','JavaScript ES6+','Tailwind CSS','HTML5','CSS3']],
- ['Backend y datos',['Node.js','Express','MySQL','REST APIs','Stripe']],
- ['SEO y analítica',['SEO técnico','Core Web Vitals','Google Analytics','Google Ads','Rank Math']],
- ['Diseño y UX/UI',['Figma','Diseño gráfico','Infoarquitectura 3D','Fotografía','Vídeo']],
- ['CMS y herramientas',['WordPress','WooCommerce','Divi 5','Git','GitHub Actions']],
- ['Forma de trabajo',['Metodologías ágiles','Design Thinking','Liderazgo','Mentoría']]];
-$('#skills').innerHTML=sk.map(s=>`<div class="skr"><span>${s[0]}</span><span>${s[1].join(', ')}</span></div>`).join('');
-
-/* trayectoria */
-const jobs=[
- ['Diseñador web y edición de vídeo · prensa','GFI España · SAMUR-PC',2003,2004.9,['Área de comunicación y prensa del SAMUR-PC: web interna, fotografía y edición de vídeo para informativos de televisión.','Maquetación de la revista interna Clave-20 y preparación de ponencias médicas.']],
- ['Diseñador gráfico e infoarquitectura 3D','GDP Arquitectura',2005,2009,['Renders técnicos y publicidad para Real Madrid, McDonald\'s, CSIC y Ayuntamiento de Madrid.','Visualización de arquitectura, maquetas e interiorismo.']],
- ['Técnico web y maquetador CSS','Soluziona / Endesa',2010,2010.9,['Optimización de la intranet corporativa con estándares de accesibilidad y HTML/CSS adaptativo.']],
- ['Responsable único de web, ecommerce, SEO y diseño','Ecodena',2013,2024.5,['Tienda online creada en 2019: ventas ×4,5 en un año, de unos 30.000 € a 135.000 €.','1.º en Google en "depuradoras de aguas residuales"; de 55 a 124 búsquedas en primera página (2022–2024).','Migración a WordPress + WooCommerce, planos y modelos 3D de producto, diseño gráfico y blog.']],
- ['Desarrollador web y consultor SEO','Freelance',2016,2026,['Aplicaciones web con stack MERN y WordPress + Divi 5.','Consultoría de SEO técnico y UX/UI orientado a conversión.','Clientes: Traza Estudio Láser, immune.institute, JG-Eventos.']],
- ['Bootcamp Full Stack y formación continua','HACK A BOSS',2024,2025.7,['Bootcamp de Programación Web Full Stack JavaScript (256 h), certificado en mayo de 2024: React, Node.js, Express, MySQL y metodologías ágiles.','Después, de noviembre de 2024 a septiembre de 2025: UX/UI, GitHub, TypeScript, Python, SSR con Gatsby y NestJS, soft skills y gestión de proyectos.']],
- ['Cofundador y full stack developer','OICHES',2023,2026,['Marketplace de la música independiente en España.','Migración de CSR a SSR con Next.js, suscripciones con Stripe, mensajería y panel de administración.']]];
-const Y0=2003,Y1=2027,pct=y=>(y-Y0)/(Y1-Y0)*100;
-$('#rows').innerHTML=jobs.map((j,i)=>`<button class="row" data-i="${i}"><span><b>${j[0]}</b><small>${j[1]} · ${j[2]}${Math.floor(j[3])>j[2]?'–'+(j[3]>=2026?'hoy':Math.floor(j[3])):''}</small></span><span class="track"><span class="bar" style="left:${pct(j[2])}%;width:${Math.max(pct(j[3]+1)-pct(j[2]),2)}%;--c:${C[i%3]}"></span></span></button>`).join('');
-const showJob=i=>{const j=jobs[i];$$('.row').forEach((r,k)=>r.classList.toggle('on',k==i));$('#det').innerHTML=`<h3>${j[0]} · ${j[1]}</h3><ul>${j[4].map(t=>`<li>${t}</li>`).join('')}</ul>`};
-$$('.row').forEach(r=>r.onclick=()=>showJob(r.dataset.i));showJob(2);
-
-/* portfolio 3D */
-const p3=[
- ['3d-depuradora-arqueta','Depuradora con arqueta','Ingeniería del agua','ing',2],
- ['3d-depuradora','Depuradora en sección','Ingeniería del agua','ing',2],
- ['3d-arquitectura','Arquitectura y maquetas','Interiores, fachadas y maquetas en madera','arq',2],
- ['3d-gama-depuradoras','Gama de depuradoras','Catálogo técnico de producto','ing',6],
- ['3d-filtro-verde','Sistema de filtro verde','Esquema de depuración natural','ing',3],
- ['3d-interiorismo-mareavina','Restaurante mareaviva','Render frente a imagen real','int',3],
- ['3d-pabellon-salamanca-1','Pabellón deportivo, Salamanca','GDP Arquitectura · interior','arq',3],
- ['3d-pabellon-salamanca-2','Pabellón deportivo, Salamanca','GDP Arquitectura · graderío','arq',3],
- ['3d-edificio-verde-1','Edificio de viviendas','GDP Arquitectura · vista aérea','arq',2],
- ['3d-edificio-verde-2','Edificio de viviendas','GDP Arquitectura · conjunto','arq',2],
- ['3d-edificio-madera','Fachada de lamas','GDP Arquitectura · exterior','arq',2,1],
- ['3d-oficinas-interior','Oficinas','GDP Arquitectura · interiorismo','int',3],
- ['3d-loft-interior','Loft','Loft-Mania · infografía','int',3],
- ['3d-pabellon-exterior','Edificio de lamas','GDP Arquitectura · exterior','arq',3],
- ['3d-nave-fachada','Nave con celosía','GDP Arquitectura · exterior','arq',3],
- ['3d-maqueta-madera','Maqueta en madera','GDP Arquitectura · concurso','arq',3],
- ['3d-maqueta-urbana','Maqueta urbana','GDP Arquitectura · vista cenital','arq',3],
- ['3d-exterior-patio','Patio y galería','GDP Arquitectura · exterior','arq',3],
- ['3d-interior-biblioteca','Interior','GDP Arquitectura · interior','int',3]];
-const cats=[['all','Todo'],['ing','Ingeniería'],['arq','Arquitectura'],['int','Interiorismo']];
-$('#f3d').innerHTML=cats.map((c,i)=>`<button class="chip${i?'':' on'}" data-c="${c[0]}" aria-pressed="${!i}">${c[1]}</button>`).join('');
-$('#g3d').innerHTML=p3.map((p,i)=>`<button class="card${p[4]>3?' wide':''}${p[5]?' mw':''}" data-c="${p[3]}" data-i="${i}" style="--s:${p[4]};--c:${C[i%3]}"><span class="im"><img loading="lazy" decoding="async" src="img/${p[0]}.jpg" alt="${p[1]}"></span><span class="cap"><b>${p[1]}</b><span>${p[2]}</span></span></button>`).join('');
-$$('#f3d .chip').forEach(b=>b.onclick=()=>{$$('#f3d .chip').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',x===b)});$$('#g3d .card').forEach(c=>c.hidden=!(b.dataset.c==='all'||c.dataset.c===b.dataset.c));try{localStorage.setItem('cv-f3d',b.dataset.c)}catch(e){}});
-try{const s=localStorage.getItem('cv-f3d');if(s)$(`#f3d [data-c="${s}"]`)?.click()}catch(e){}
-
-/* webs */
-const sites=[
- {n:'OICHES',u:'oiches.com',d:'Plataforma que conecta artistas, salas y profesionales de la música independiente. Cofundador, diseño UX/UI y desarrollo full stack.',t:['Next.js','React','Node.js','MySQL','Tailwind','Stripe'],p:[['Inicio','web-oiches-home'],['Concierto 2025','web-oiches-concierto']]},
- {n:'SoundLife',u:'soundlife · producción audiovisual',d:'Web para una empresa de sonido, iluminación y pantallas LED para eventos en Sevilla. Diseño y desarrollo web.',t:['Diseño web','UX/UI','WordPress','SEO'],p:[['Sobre nosotros','web-soundlife-nosotros'],['Pantallas LED','web-soundlife-led']]}];
-$('#sites').innerHTML=sites.map((s,i)=>`<article class="site"><div class="brw"><div class="top"><i></i><i></i><i></i><span class="url">${s.u}</span></div><div class="tabs">${s.p.map((p,k)=>`<button data-s="${i}" data-k="${k}" class="${k?'':'on'}">${p[0]}</button>`).join('')}</div><div class="view" id="v${i}" tabindex="0" aria-label="Captura de ${s.n}"><img loading="lazy" decoding="async" src="img/${s.p[0][1]}.jpg" alt="${s.n}: ${s.p[0][0]}"></div></div><h3>${s.n}</h3><p>${s.d}</p><div class="tags">${s.t.map(t=>`<span>${t}</span>`).join('')}</div></article>`).join('');
-const cur=sites.map(()=>0);
-$$('.tabs button').forEach(b=>b.onclick=()=>{const i=+b.dataset.s,k=+b.dataset.k,s=sites[i];cur[i]=k;b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));const v=$('#v'+i);v.scrollTop=0;const im=v.querySelector('img');im.src=`img/${s.p[k][1]}.jpg`;im.alt=`${s.n}: ${s.p[k][0]}`});
-
-/* proyectos */
-const pj=[
- ['OICHES','Cofundador y full stack · 2023–hoy','Marketplace de la música independiente en España. Migración de CSR a SSR con Next.js, mensajería, suscripciones con Stripe, panel de administración, RGPD y anuncios "Se busca".','oiches.com'],
- ['Hub Musical','Cofundador y desarrollador','Directorio B2B del ecosistema musical en España. Diseño de la interfaz, modelo de datos de búsqueda y panel de administración avanzado.',''],
- ['Traza Estudio Láser','Diseño y desarrollo web · 2024–hoy','WordPress + Divi 5 con child theme, sistema de diseño propio, portfolio filtrable con CPT, formularios, textos legales RGPD y SEO técnico.','trazaestudiolaser.es']];
-$('#proj').innerHTML=pj.map(p=>`<div class="pjr"><div><h3>${p[0]}</h3><span class="k">${p[1]}</span></div><p>${p[2]}</p><div>${p[3]?`<a href="https://${p[3]}">${p[3]} ↗</a>`:''}</div></div>`).join('');
-
-/* traza */
-const tz=[['traza-home-1','Home · grabado láser personalizado'],['traza-home-2','Home · materiales y proyectos'],['traza-home-3','Home · proceso y footer'],['traza-b2b-1','B2B · regalos corporativos y señalética'],['traza-b2b-2','B2B · casos de uso'],['traza-b2b-3','B2B · proceso y portfolio industrial'],['traza-movil-presupuesto','Móvil · solicitar presupuesto'],['traza-portfolio-tablet','Tablet · portfolio',1]];
-const car=$('#car');
-car.innerHTML=tz.map((t,i)=>`<button class="${t[2]?'p':''}" data-i="${i}"><img loading="lazy" decoding="async" src="img/${t[0]}.jpg" alt="Traza Estudio Láser: ${t[1]}"></button>`).join('');
-let ti=0;const tgo=i=>{ti=(i+tz.length)%tz.length;car.scrollTo({left:car.children[ti].offsetLeft-car.offsetLeft,behavior:'smooth'})};
-const tlab=()=>{$('#ci').textContent=`${ti+1} / ${tz.length} · ${tz[ti][1]}`};
-car.addEventListener('scroll',()=>{ti=Math.round(car.scrollLeft/car.clientWidth);tlab()},{passive:true});tlab();
-$('#cp').onclick=()=>tgo(ti-1);$('#cx').onclick=()=>tgo(ti+1);
-car.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();tgo(ti+1)}if(e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();tgo(ti-1)}});
-
-/* webs antiguas */
-const arch=[
- ['julianzapata.com','Estudio de arquitectura y diseño GDP: web, logotipos e infoarquitectura 3D para clientes como Ferratec, Fatecsa o DPE.',['old-web-julianzapata-1','old-web-julianzapata-2','old-web-julianzapata-3']],
- ['Boletín del CIS','Boletín interno del Centro de Investigaciones Sociológicas, maquetado en HTML desde el número 1.',['old-web-cis-1','old-web-cis-2']],
- ['desarrollo-profesional.es','Web corporativa de Lidertraining, formación para empresas.',['old-web-lidertraining-1','old-web-lidertraining-2']]];
-$('#archg').innerHTML=arch.map((a,i)=>`<button data-i="${i}"><span class="im"><img loading="lazy" decoding="async" src="img/${a[2][0]}.jpg" alt="${a[0]}"></span><b>${a[0]}</b><span class="d">${a[1]}</span></button>`).join('');
-
-/* visor */
-let list=[],li=0;
-const lb=$('#lb'),draw=()=>{const it=list[li];$('#lbImg').src=it.src;$('#lbImg').alt=it.t;$('#lbT').textContent=it.t;$('#lbPic').classList.toggle('tall',!!it.tall);$('#lbPic').scrollTop=0;$('#lbP').hidden=$('#lbN').hidden=list.length<2};
-let back;const open=(l,i)=>{back=document.activeElement;list=l;li=Math.max(0,i);draw();lb.classList.add('open');document.body.classList.add('lock');$('#lbX').focus()},close=()=>{lb.classList.remove('open');document.body.classList.remove('lock');back?.focus?.()};
-$('#more3').onclick=()=>{const g=$('#g3d');g.classList.toggle('lim');$('#more3').textContent=g.classList.contains('lim')?'Ver los 19 renders':'Ver menos'};
-const l3=()=>$$('#g3d .card:not([hidden])').map(c=>({src:c.querySelector('img').src,t:c.querySelector('b').textContent,el:c}));
-$$('#g3d .card').forEach(c=>c.onclick=()=>{const l=l3();open(l,l.findIndex(x=>x.el===c))});
-$$('#archg button').forEach(b=>b.onclick=()=>{const a=arch[b.dataset.i];open(a[2].map(f=>({src:`img/${f}.jpg`,t:a[0]})),0)});
-[...car.children].forEach((b,i)=>b.onclick=()=>open(tz.map(t=>({src:`img/${t[0]}.jpg`,t:`Traza Estudio Láser · ${t[1]}`})),i));
-sites.forEach((s,i)=>{$('#v'+i).onclick=()=>open(s.p.map(p=>({src:`img/${p[1]}.jpg`,t:`${s.n} · ${p[0]}`,tall:1})),cur[i])});
-$('#lbX').onclick=close;$('#lbP').onclick=()=>{li=(li-1+list.length)%list.length;draw()};$('#lbN').onclick=()=>{li=(li+1)%list.length;draw()};
-lb.onclick=e=>{if(e.target===lb||e.target.id==='lbPic')close()};
-
-/* instagram */
-const ig=[['ig-oficios-1','Un concierto son 11 oficios','car'],['ig-oficios-2','Quién toca: artistas y agencias','car'],['ig-oficios-3','Quién acoge: salas y eventos','car'],['ig-se-busca','Cómo escribir un anuncio Se Busca','car'],['ig-tip-2','Tip 2: cuenta qué das y qué buscas','car'],['ig-concierto-1','Concierto Oiches 2025 · Andrei La Ley','con'],['ig-concierto-2','Concierto Oiches 2025 · en directo','con'],['ig-concierto-3','Concierto Oiches 2025 · en directo','con'],['ig-concierto-4','Concierto Oiches 2025 · un artista global','con'],['ig-concierto-5','Concierto Oiches 2025 · 20 de septiembre','con']];
-const igc=[['car','Carruseles'],['con','Concierto Oiches 2025']];
-$('#figs').innerHTML=igc.map((c,i)=>`<button class="chip${i?'':' on'}" data-c="${c[0]}" aria-pressed="${!i}">${c[1]}</button>`).join('');
-$('#igg').innerHTML=ig.map((g,i)=>`<button data-c="${g[2]}" data-i="${i}"${g[2]==='car'?'':' hidden'}><img loading="lazy" decoding="async" src="img/${g[0]}.jpg" alt="${g[1]}"></button>`).join('');
-const igShow=c=>{$$('#figs .chip').forEach(x=>{x.classList.toggle('on',x.dataset.c===c);x.setAttribute('aria-pressed',x.dataset.c===c)});$$('#igg button').forEach(b=>b.hidden=b.dataset.c!==c);$('#igg').classList.toggle('sq',c==='con')};
-$$('#figs .chip').forEach(b=>b.onclick=()=>igShow(b.dataset.c));
-$$('#igg button').forEach(b=>b.onclick=()=>{const l=ig.filter(g=>g[2]===b.dataset.c).map(g=>({src:`img/${g[0]}.jpg`,t:`@oiches_musica · ${g[1]}`}));open(l,l.findIndex(x=>x.src.endsWith(ig[b.dataset.i][0]+'.jpg')))});
-
-const gd=[["gd-peluqueria-carta-1", "Carta de peluquería · propuesta 1"], ["gd-peluqueria-carta-2", "Carta de peluquería · propuesta 2"], ["gd-peluqueria-carta-3", "Carta de peluquería · propuesta 3"], ["gd-peluqueria-calle", "Caballete de calle"], ["gd-peluqueria-escaparate", "Cartel luminoso de escaparate"], ["gd-estetica-carta", "Carta de estética"]];
-$('#gdg').innerHTML=gd.map((g,i)=>`<button data-i="${i}"><img loading="lazy" decoding="async" src="img/${g[0]}.jpg" alt="${g[1]}"><span>${g[1]}</span></button>`).join('');
-$$('#gdg button').forEach(b=>b.onclick=()=>open(gd.map(g=>({src:`img/${g[0]}.jpg`,t:g[1]})),+b.dataset.i));
-
-/* navegación tipo deck */
-const secs=$$('section');
-$('#nav').innerHTML=secs.map(s=>`<a href="#${s.id}">${s.dataset.t}</a>`).join('');
-$('#dots').innerHTML=secs.map(s=>`<button aria-label="${s.dataset.t}"></button>`).join('');
-$$('#dots button').forEach((b,i)=>b.onclick=()=>secs[i].scrollIntoView());
-let now=0;
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){now=secs.indexOf(e.target);$$('#nav a').forEach((a,i)=>a.classList.toggle('on',i===now));$$('#dots button').forEach((a,i)=>a.classList.toggle('on',i===now));$('#cnt').textContent=`${now+1} / ${secs.length}`;$$('#nav a')[now].scrollIntoView({block:'nearest',inline:'nearest'})}}),{rootMargin:'-45% 0px -45% 0px'});
-secs.forEach(s=>io.observe(s));
-addEventListener('keydown',e=>{
- if(lb.classList.contains('open')){if(e.key==='Tab'){const f=[...lb.querySelectorAll('button:not([hidden])')],a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}}if(e.key==='Escape')close();if(e.key==='ArrowRight')$('#lbN').click();if(e.key==='ArrowLeft')$('#lbP').click();return}
- if(e.target.closest('.view,.car,video'))return;
- if(['PageDown','ArrowRight'].includes(e.key)){e.preventDefault();secs[Math.min(now+1,secs.length-1)].scrollIntoView()}
- if(['PageUp','ArrowLeft'].includes(e.key)){e.preventDefault();secs[Math.max(now-1,0)].scrollIntoView()}
-});
-
-/* copiar email */
-$('#mail').onclick=async()=>{try{await navigator.clipboard.writeText('franciscojdorado@gmail.com');$('#ok').textContent='Email copiado'}catch(e){$('#ok').textContent='No se pudo copiar: selecciona el texto de arriba'}};
-}
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -10% 0px'});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}else{document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'))}
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.job').forEach(d=>{d.addEventListener('mouseenter',()=>d.open=true);d.addEventListener('mouseleave',()=>{if(!d.matches(':focus-within'))d.open=false})})}
 </script>
 </body>
+</html>
+
 </html>
